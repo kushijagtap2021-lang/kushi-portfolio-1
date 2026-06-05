@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushi Jagtap | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --cream:#f8f5ef;
+    --sage:#dce9df;
+    --dark:#151515;
+    --gold:#c9a66b;
+    --rose:#f7dce4;
+    --white:#ffffff;
+}
+
+body{
+    background:var(--cream);
+    color:var(--dark);
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* NAVIGATION */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 8%;
+}
+
+.logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    font-style:italic;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:80px 10%;
+    position:relative;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero-subtitle{
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:20px;
+    font-size:0.9rem;
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:7rem;
+    line-height:0.95;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.9;
+    max-width:700px;
+    margin:auto;
+    color:#444;
+}
+
+.italic{
+    font-style:italic;
+    color:var(--gold);
+}
+
+/* HEART BUTTON */
+
+.heart-btn{
+    display:inline-block;
+    margin-top:40px;
+    position:relative;
+    background:#ff8fab;
+    color:white;
+    padding:18px 35px;
+    border:none;
+    font-size:1rem;
+    cursor:pointer;
+    transform:rotate(-45deg);
+    transition:0.4s;
+}
+
+.heart-btn:before,
+.heart-btn:after{
+    content:"";
+    width:100%;
+    height:100%;
+    background:#ff8fab;
+    border-radius:50%;
+    position:absolute;
+}
+
+.heart-btn:before{
+    top:-50%;
+    left:0;
+}
+
+.heart-btn:after{
+    left:50%;
+    top:0;
+}
+
+.heart-btn span{
+    display:block;
+    transform:rotate(45deg);
+    position:relative;
+    z-index:10;
+    font-weight:600;
+}
+
+.heart-btn:hover{
+    transform:rotate(-45deg) scale(1.08);
+}
+
+/* SECTION TITLE */
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+}
+
+.section-title p{
+    font-style:italic;
+    color:var(--gold);
+    margin-top:10px;
+}
+
+/* CARDS */
+
+.cards{
+    padding:100px 8%;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.card p{
+    line-height:1.8;
+    color:#555;
+}
+
+/* CONTACT */
+
+.contact{
+    background:var(--sage);
+    padding:100px 8%;
+    text-align:center;
+}
+
+.contact h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:1.1rem;
+    margin:12px 0;
+}
+
+/* EXIT BUTTON */
+
+.exit-section{
+    text-align:center;
+    padding:80px 0;
+}
+
+.exit-btn{
+    background:black;
+    color:white;
+    border:none;
+    padding:18px 50px;
+    border-radius:50px;
+    font-size:1rem;
+    cursor:pointer;
+    letter-spacing:2px;
+    transition:0.3s;
+}
+
+.exit-btn:hover{
+    background:#333;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    font-style:italic;
+    color:#777;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:4rem;
+}
+
+.section-title h2,
+.contact h2{
+    font-size:3rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">KJ</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cards">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-subtitle">
+            Student • Creative • Confident
+        </div>
+
+        <h1>
+            KUSHI<br>JAGTAP
+        </h1>
+
+        <p>
+            A passionate <span class="italic">10th Grade Student</span> from
+            Chrysalis High School with a love for
+            <span class="italic">Computer Applications</span>,
+            creativity, discipline, and continuous learning.
+            I believe in combining imagination with determination to create
+            meaningful experiences and achieve new milestones.
+        </p>
+
+        <button class="heart-btn">
+            <span>Explore My Journey ♥</span>
+        </button>
+
+    </div>
+
+</section>
+
+<section class="cards" id="cards">
+
+    <div class="section-title">
+        <h2>My Portfolio</h2>
+        <p>Discover who I am and what inspires me.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card" id="about">
+            <h3>About Me</h3>
+            <p>
+                Hello! I'm <strong>Kushi Jagtap</strong>, a 10th-grade student at
+                Chrysalis High School. I am curious, hardworking, and always eager
+                to learn new things. My favorite subject is Computer Applications,
+                where I enjoy exploring technology and creativity together.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Achievements</h3>
+            <p>
+                I have earned a <strong>Green Belt in Martial Arts</strong>,
+                demonstrating discipline, perseverance, focus, and dedication.
+                Martial arts has helped me build confidence and resilience both
+                inside and outside the training arena.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Hobbies</h3>
+            <p>
+                My creative side shines through
+                <strong>Drawing</strong> and <strong>Singing</strong>.
+                Drawing allows me to express imagination visually, while singing
+                helps me connect with music and emotion.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Education & Learning</h3>
+            <p>
+                I study at <strong>Chrysalis High School</strong> and attend
+                <strong>Aakash, Gunjur</strong>.
+                I am focused on academic growth and continuously developing my
+                skills to prepare for future opportunities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>📧 Gmail</p>
+    <p><strong>kushijagtap2021@gmail.com</strong></p>
+
+    <br>
+
+    <p>📱 WhatsApp</p>
+    <p><strong>+91 636 4678 560</strong></p>
+
+</section>
+
+<section class="exit-section">
+
+    <button class="exit-btn" onclick="window.close()">
+        EXIT
+    </button>
+
+</section>
+
+<footer>
+    Designed with confidence, creativity, and elegance • Kushi Jagtap
+</footer>
+
+</body>
+</html>
