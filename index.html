@@ -3,444 +3,434 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kushi Jagtap | Vogue Portfolio</title>
+<title>Kushi Jagtap | Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
 
 :root{
-    --cream:#f8f4ef;
-    --sage:#dfe9e2;
-    --blush:#f8d7df;
-    --gold:#c9a86a;
-    --charcoal:#161616;
-    --white:#ffffff;
+--cream:#faf7f2;
+--beige:#f0e8dd;
+--sage:#d9e6dc;
+--pink:#ffd9e8;
+--gold:#c6a56b;
+--dark:#141414;
+--white:#ffffff;
 }
 
 body{
-    background:var(--cream);
-    color:var(--charcoal);
-    font-family:'Montserrat',sans-serif;
-    overflow-x:hidden;
+font-family:'Inter',sans-serif;
+background:var(--cream);
+color:var(--dark);
+overflow-x:hidden;
 }
 
 /* NAVBAR */
 
 nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:30px 8%;
-    position:sticky;
-    top:0;
-    background:rgba(248,244,239,0.95);
-    backdrop-filter:blur(10px);
-    z-index:100;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px 8%;
 }
 
 .logo{
-    font-family:'Cormorant Garamond',serif;
-    font-size:2.2rem;
-    font-weight:700;
-    letter-spacing:4px;
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+font-weight:700;
+letter-spacing:4px;
 }
 
 nav ul{
-    display:flex;
-    list-style:none;
-    gap:30px;
+display:flex;
+gap:30px;
+list-style:none;
 }
 
 nav a{
-    text-decoration:none;
-    color:var(--charcoal);
-    font-style:italic;
-    transition:0.3s;
+text-decoration:none;
+color:var(--dark);
+font-style:italic;
+transition:0.3s;
 }
 
 nav a:hover{
-    color:var(--gold);
+color:var(--gold);
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:100px 10%;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:80px 10%;
 }
 
 .hero-content{
-    max-width:950px;
+max-width:900px;
 }
 
-.subtitle{
-    color:var(--gold);
-    letter-spacing:6px;
-    text-transform:uppercase;
-    margin-bottom:20px;
-    font-size:0.9rem;
+.hero-sub{
+letter-spacing:6px;
+text-transform:uppercase;
+font-size:0.9rem;
+color:var(--gold);
+margin-bottom:20px;
 }
 
 .hero h1{
-    font-family:'Cormorant Garamond',serif;
-    font-size:8rem;
-    line-height:0.9;
-    margin-bottom:30px;
-    letter-spacing:3px;
+font-family:'Cormorant Garamond',serif;
+font-size:8rem;
+line-height:0.9;
+margin-bottom:30px;
 }
 
 .hero p{
-    font-size:1.15rem;
-    line-height:2;
-    color:#555;
-    max-width:750px;
-    margin:auto;
+font-size:1.15rem;
+line-height:2;
+color:#555;
+max-width:700px;
+margin:auto;
 }
 
-.italic{
-    font-style:italic;
-    color:var(--gold);
-    font-weight:600;
+.accent{
+font-style:italic;
+color:var(--gold);
+font-weight:600;
 }
 
 /* HEART BUTTON */
 
-.heart-wrapper{
-    margin-top:60px;
+.heart-container{
+margin-top:60px;
+display:flex;
+justify-content:center;
 }
 
 .heart-btn{
-    position:relative;
-    width:140px;
-    height:140px;
-    background:#ff8fab;
-    border:none;
-    transform:rotate(-45deg);
-    cursor:pointer;
-    transition:0.4s;
+position:relative;
+width:120px;
+height:120px;
+background:#ff7aa2;
+transform:rotate(-45deg);
+border:none;
+cursor:pointer;
+transition:0.4s;
 }
 
-.heart-btn::before,
-.heart-btn::after{
-    content:"";
-    width:140px;
-    height:140px;
-    background:#ff8fab;
-    border-radius:50%;
-    position:absolute;
+.heart-btn:before,
+.heart-btn:after{
+content:"";
+position:absolute;
+width:120px;
+height:120px;
+background:#ff7aa2;
+border-radius:50%;
 }
 
-.heart-btn::before{
-    top:-70px;
-    left:0;
+.heart-btn:before{
+top:-60px;
+left:0;
 }
 
-.heart-btn::after{
-    left:70px;
-    top:0;
+.heart-btn:after{
+left:60px;
+top:0;
 }
 
 .heart-btn span{
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%) rotate(45deg);
-    color:white;
-    font-weight:600;
-    z-index:10;
-    width:100%;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) rotate(45deg);
+z-index:10;
+color:white;
+font-weight:600;
 }
 
 .heart-btn:hover{
-    transform:rotate(-45deg) scale(1.08);
+transform:rotate(-45deg) scale(1.08);
 }
 
 /* SECTION */
 
 .section{
-    padding:120px 8%;
+padding:120px 8%;
 }
 
 .section-title{
-    text-align:center;
-    margin-bottom:70px;
+text-align:center;
+margin-bottom:70px;
 }
 
 .section-title h2{
-    font-family:'Cormorant Garamond',serif;
-    font-size:4.5rem;
+font-family:'Cormorant Garamond',serif;
+font-size:4rem;
 }
 
 .section-title p{
-    color:var(--gold);
-    font-style:italic;
-    margin-top:10px;
+margin-top:10px;
+font-style:italic;
+color:var(--gold);
 }
 
 /* CARDS */
 
-.card-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:35px;
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
 }
 
 .card{
-    background:white;
-    padding:40px;
-    border-radius:30px;
-    box-shadow:0 12px 35px rgba(0,0,0,0.08);
-    transition:0.4s;
+background:var(--white);
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+transition:0.4s;
 }
 
 .card:hover{
-    transform:translateY(-10px);
+transform:translateY(-10px);
 }
 
 .card h3{
-    font-family:'Cormorant Garamond',serif;
-    font-size:2rem;
-    margin-bottom:20px;
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+margin-bottom:20px;
 }
 
 .card p{
-    line-height:1.9;
-    color:#555;
+line-height:1.9;
+color:#555;
 }
 
 /* CONTACT */
 
 .contact{
-    background:var(--sage);
-    padding:120px 8%;
-    text-align:center;
+background:var(--sage);
+padding:120px 8%;
+text-align:center;
 }
 
 .contact h2{
-    font-family:'Cormorant Garamond',serif;
-    font-size:4.5rem;
-    margin-bottom:25px;
+font-family:'Cormorant Garamond',serif;
+font-size:4rem;
+margin-bottom:30px;
 }
 
 .contact-box{
-    background:white;
-    max-width:700px;
-    margin:auto;
-    padding:40px;
-    border-radius:30px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+background:white;
+max-width:700px;
+margin:auto;
+padding:50px;
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
 }
 
 .contact-box p{
-    margin:15px 0;
-    font-size:1.1rem;
+margin:15px 0;
+font-size:1.1rem;
 }
 
 /* EXIT BUTTON */
 
-.exit-section{
-    text-align:center;
-    padding:80px;
+.exit-area{
+text-align:center;
+padding:80px;
 }
 
 .exit-btn{
-    padding:18px 60px;
-    border:none;
-    background:black;
-    color:white;
-    font-size:1rem;
-    border-radius:50px;
-    letter-spacing:3px;
-    cursor:pointer;
-    transition:0.3s;
+background:black;
+color:white;
+border:none;
+padding:18px 50px;
+border-radius:50px;
+font-size:1rem;
+letter-spacing:3px;
+cursor:pointer;
+transition:0.3s;
 }
 
 .exit-btn:hover{
-    transform:scale(1.05);
-    background:#333;
+transform:scale(1.05);
+background:#333;
 }
 
 /* FOOTER */
 
 footer{
-    text-align:center;
-    padding:30px;
-    color:#777;
-    font-style:italic;
+text-align:center;
+padding:30px;
+font-style:italic;
+color:#777;
 }
+
+/* RESPONSIVE */
 
 @media(max-width:768px){
 
 .hero h1{
-    font-size:4.5rem;
+font-size:4.5rem;
 }
 
 .section-title h2,
 .contact h2{
-    font-size:3rem;
-}
-
-.heart-btn,
-.heart-btn::before,
-.heart-btn::after{
-    width:100px;
-    height:100px;
-}
-
-.heart-btn::before{
-    top:-50px;
-}
-
-.heart-btn::after{
-    left:50px;
+font-size:3rem;
 }
 
 }
+
 </style>
 </head>
 <body>
 
 <nav>
-    <div class="logo">KJ</div>
+<div class="logo">KJ</div>
 
-    <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
 </nav>
 
 <section class="hero">
 
-    <div class="hero-content">
+<div class="hero-content">
 
-        <div class="subtitle">Student • Creative • Confident</div>
+<div class="hero-sub">
+Student • Creative • Confident
+</div>
 
-        <h1>KUSHI<br>JAGTAP</h1>
+<h1>
+KUSHI<br>
+JAGTAP
+</h1>
 
-        <p>
-            A passionate <span class="italic">10th Grade Student</span> from
-            Chrysalis High School with a love for
-            <span class="italic">Computer Applications</span>,
-            creativity, self-discipline, and continuous growth.
-            I believe every achievement starts with curiosity,
-            dedication, and confidence.
-        </p>
+<p>
+A passionate <span class="accent">10th Grade Student</span> from
+Chrysalis High School who loves
+<span class="accent">Computer Applications</span>,
+creative expression, and personal growth.
+I believe in learning with confidence, discipline,
+and curiosity while pursuing excellence in everything I do.
+</p>
 
-        <div class="heart-wrapper">
-            <button class="heart-btn">
-                <span>Explore</span>
-            </button>
-        </div>
+<div class="heart-container">
+<button class="heart-btn">
+<span>Explore</span>
+</button>
+</div>
 
-    </div>
+</div>
 
 </section>
 
 <section class="section" id="portfolio">
 
-    <div class="section-title">
-        <h2>My Portfolio</h2>
-        <p>An elegant glimpse into my journey</p>
-    </div>
+<div class="section-title">
+<h2>My Portfolio</h2>
+<p>A glimpse into my journey and passions.</p>
+</div>
 
-    <div class="card-grid">
+<div class="cards">
 
-        <div class="card" id="about">
-            <h3>About Me</h3>
-            <p>
-                Hello! I'm <strong>Kushi Jagtap</strong>, a 10th-grade student
-                at Chrysalis High School. I enjoy learning, exploring new ideas,
-                and challenging myself to become better every day.
-            </p>
-        </div>
+<div class="card" id="about">
+<h3>About Me</h3>
+<p>
+Hello! I'm <strong>Kushi Jagtap</strong>, a 10th-grade student at
+Chrysalis High School. I enjoy learning new skills,
+exploring technology, and expressing my creativity.
+</p>
+</div>
 
-        <div class="card">
-            <h3>Achievements</h3>
-            <p>
-                I have earned a <strong>Green Belt in Martial Arts</strong>,
-                reflecting my discipline, determination, focus, and commitment
-                to excellence.
-            </p>
-        </div>
+<div class="card">
+<h3>Achievements</h3>
+<p>
+I have earned a <strong>Green Belt in Martial Arts</strong>,
+which reflects dedication, focus, discipline,
+and perseverance.
+</p>
+</div>
 
-        <div class="card">
-            <h3>Favorite Subject</h3>
-            <p>
-                Computer Applications is my favorite subject. I enjoy learning
-                about technology, coding, creativity, and how digital tools can
-                be used to solve real-world problems.
-            </p>
-        </div>
+<div class="card">
+<h3>Favorite Subject</h3>
+<p>
+My favorite subject is <strong>Computer Applications</strong>.
+I enjoy understanding technology, digital creativity,
+and problem-solving through computers.
+</p>
+</div>
 
-        <div class="card">
-            <h3>Hobbies</h3>
-            <p>
-                I love <strong>Drawing</strong> and <strong>Singing</strong>.
-                These hobbies allow me to express creativity, imagination,
-                confidence, and emotion.
-            </p>
-        </div>
+<div class="card">
+<h3>Hobbies</h3>
+<p>
+I love <strong>Drawing</strong> and <strong>Singing</strong>.
+These hobbies allow me to express creativity,
+imagination, and confidence.
+</p>
+</div>
 
-        <div class="card">
-            <h3>Learning Journey</h3>
-            <p>
-                Along with school, I attend <strong>Aakash, Gunjur</strong>
-                where I continue developing my academic skills and preparing
-                for future goals.
-            </p>
-        </div>
+<div class="card">
+<h3>Learning Journey</h3>
+<p>
+Alongside school, I attend <strong>Aakash, Gunjur</strong>,
+where I continue developing my academic knowledge
+and preparing for future goals.
+</p>
+</div>
 
-        <div class="card">
-            <h3>Future Vision</h3>
-            <p>
-                I aim to continue growing academically and creatively while
-                developing strong technical skills that help me achieve my
-                ambitions and make a positive impact.
-            </p>
-        </div>
+<div class="card">
+<h3>Contact Information</h3>
+<p>
+📧 kushijagtap@gmail.com
+<br><br>
+📱 +91 636 2678 560
+</p>
+</div>
 
-    </div>
+</div>
 
 </section>
 
 <section class="contact" id="contact">
 
-    <h2>Contact Information</h2>
+<h2>Get In Touch</h2>
 
-    <div class="contact-box">
+<div class="contact-box">
 
-        <p>📧 <strong>Email</strong></p>
-        <p>kushijagtap@gmail.com</p>
+<p><strong>Email</strong></p>
+<p>kushijagtap@gmail.com</p>
 
-        <br>
+<br>
 
-        <p>📱 <strong>WhatsApp</strong></p>
-        <p>+91 636 2678 560</p>
+<p><strong>WhatsApp</strong></p>
+<p>+91 636 2678 560</p>
 
-    </div>
+</div>
 
 </section>
 
-<section class="exit-section">
-    <button class="exit-btn" onclick="window.close()">
-        EXIT
-    </button>
-</section>
+<div class="exit-area">
+<button class="exit-btn" onclick="window.close()">
+EXIT
+</button>
+</div>
 
 <footer>
-    ✦ Designed with elegance, confidence, and creativity • Kushi Jagtap ✦
+✦ Designed with elegance, confidence, and creativity • Kushi Jagtap ✦
 </footer>
 
 </body>
